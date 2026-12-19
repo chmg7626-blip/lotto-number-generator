@@ -1,29 +1,29 @@
 {
-  "round": 1254,
+  "round": 1255,
   "tiers": [
     {
       "rank": 1,
-      "winners": 20,
-      "prizePerGame": 1465062394
+      "winners": 14,
+      "prizePerGame": 2038660849
     },
     {
       "rank": 2,
-      "winners": 74,
-      "prizePerGame": 65993802
+      "winners": 73,
+      "prizePerGame": 65162676
     },
     {
       "rank": 3,
-      "winners": 3058,
-      "prizePerGame": 1596973
+      "winners": 3266,
+      "prizePerGame": 1456484
     },
     {
       "rank": 4,
-      "winners": 148633,
+      "winners": 165982,
       "prizePerGame": 50000
     },
     {
       "rank": 5,
-      "winners": 2515062,
+      "winners": 2604574,
       "prizePerGame": 5000
     }
   ]
